@@ -5,8 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Diálogo Interior: Evangelio del día y oración diaria</title>
-    <meta name="description" content="Rezá el Evangelio de cada día con lectio divina: lecturas, salmo, comentario, Luces del día, diario espiritual, santo del día y oraciones. Gratis, sin anuncios, en iOS y Android.">
-    <link rel="canonical" href="https://valenfrancesch.github.io/dialogo-interior-web/">
+    <meta name="description" content="App católica para rezar el Evangelio del día con lectio divina: lecturas, Luces del día, diario espiritual, santo del día y oraciones. Gratis y sin anuncios.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://dialogointerior.app/">
 
     <meta name="theme-color" content="#F9F6F0" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
@@ -22,8 +23,9 @@
     <meta property="og:site_name" content="Diálogo Interior">
     <meta property="og:title" content="Diálogo Interior: el Evangelio hecho vida en tu corazón">
     <meta property="og:description" content="La app que te acompaña en tu oración de todos los días. Gratis, sin anuncios, en iOS y Android.">
-    <meta property="og:url" content="https://valenfrancesch.github.io/dialogo-interior-web/">
-    <meta property="og:image" content="https://valenfrancesch.github.io/dialogo-interior-web/og-image.png">
+    <meta property="og:url" content="https://dialogointerior.app/">
+    <meta property="og:image" content="https://dialogointerior.app/og-image.png">
+    <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Diálogo Interior: El Evangelio hecho vida en tu corazón">
@@ -37,20 +39,102 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "MobileApplication",
-        "name": "Diálogo Interior",
-        "description": "App católica para rezar el Evangelio de cada día con lectio divina, diario espiritual, santo del día y oraciones.",
-        "operatingSystem": "iOS, Android",
-        "applicationCategory": "LifestyleApplication",
-        "inLanguage": "es",
-        "url": "https://valenfrancesch.github.io/dialogo-interior-web/",
-        "image": "https://valenfrancesch.github.io/dialogo-interior-web/og-image.png",
-        "author": { "@type": "Person", "name": "Valentina Francesch" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "sameAs": [
-            "https://apps.apple.com/app/id6762490880",
-            "https://play.google.com/store/apps/details?id=com.dialogointerior.app",
-            "https://www.instagram.com/dialogo.interior.app/"
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://dialogointerior.app/#organization",
+                "name": "Diálogo Interior",
+                "url": "https://dialogointerior.app/",
+                "logo": { "@type": "ImageObject", "url": "https://dialogointerior.app/icon.png", "width": 512, "height": 512 },
+                "description": "Diálogo Interior es una app católica gratuita y sin anuncios para rezar el Evangelio de cada día con lectio divina.",
+                "founder": { "@id": "https://dialogointerior.app/#valen" },
+                "email": "dialogo.interior.app@gmail.com",
+                "sameAs": [
+                    "https://www.instagram.com/dialogo.interior.app/",
+                    "https://apps.apple.com/app/id6762490880",
+                    "https://play.google.com/store/apps/details?id=com.dialogointerior.app"
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://dialogointerior.app/#valen",
+                "name": "Valentina Francesch",
+                "alternateName": "Valen Francesch",
+                "description": "Creadora de Diálogo Interior. Estudia Ingeniería en Sistemas en Argentina y acompaña a grupos de jóvenes en su desarrollo espiritual y personal.",
+                "nationality": "AR",
+                "worksFor": { "@id": "https://dialogointerior.app/#organization" }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://dialogointerior.app/#website",
+                "url": "https://dialogointerior.app/",
+                "name": "Diálogo Interior",
+                "inLanguage": "es",
+                "publisher": { "@id": "https://dialogointerior.app/#organization" }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://dialogointerior.app/#webpage",
+                "url": "https://dialogointerior.app/",
+                "name": "Diálogo Interior: Evangelio del día y oración diaria",
+                "inLanguage": "es",
+                "isPartOf": { "@id": "https://dialogointerior.app/#website" },
+                "about": { "@id": "https://dialogointerior.app/#app" },
+                "primaryImageOfPage": "https://dialogointerior.app/og-image.png"
+            },
+            {
+                "@type": "MobileApplication",
+                "@id": "https://dialogointerior.app/#app",
+                "name": "Diálogo Interior",
+                "alternateName": "Diálogo Interior: Evangelio",
+                "description": "App católica para rezar el Evangelio de cada día con lectio divina: lecturas de la misa, salmo y comentario, Luces del día, diario espiritual privado, santo del día, Ángelus y audiencia del Papa, y oraciones. Gratis, sin anuncios y sin suscripciones.",
+                "operatingSystem": "iOS, Android",
+                "applicationCategory": "LifestyleApplication",
+                "applicationSubCategory": "Religión y espiritualidad",
+                "inLanguage": "es",
+                "isAccessibleForFree": true,
+                "url": "https://dialogointerior.app/",
+                "image": "https://dialogointerior.app/og-image.png",
+                "screenshot": [
+                    "https://dialogointerior.app/assets/img/evangelio-720.webp",
+                    "https://dialogointerior.app/assets/img/luces-720.webp",
+                    "https://dialogointerior.app/assets/img/santo-720.webp",
+                    "https://dialogointerior.app/assets/img/widget-720.webp"
+                ],
+                "featureList": [
+                    "Lecturas del día, salmo, Evangelio y comentario según el calendario litúrgico",
+                    "Textos bíblicos de El Libro del Pueblo de Dios (Conferencia Episcopal Argentina)",
+                    "Luz del día y Propósito del día",
+                    "Diario espiritual privado",
+                    "Santo del día",
+                    "Ángelus y audiencia general del Papa",
+                    "Biblioteca de oraciones",
+                    "Widgets, recordatorio y racha de oración",
+                    "Lecturas sin conexión para los próximos 7 días",
+                    "Modo oscuro y modo oración"
+                ],
+                "author": { "@id": "https://dialogointerior.app/#valen" },
+                "publisher": { "@id": "https://dialogointerior.app/#organization" },
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "13", "bestRating": "5", "worstRating": "1" },
+                "sameAs": [
+                    "https://apps.apple.com/app/id6762490880",
+                    "https://play.google.com/store/apps/details?id=com.dialogointerior.app"
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://dialogointerior.app/#preguntas",
+                "isPartOf": { "@id": "https://dialogointerior.app/#webpage" },
+                "mainEntity": [
+                    { "@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Diálogo Interior es gratis, sin anuncios y sin suscripciones. Se sostiene con colaboraciones voluntarias." } },
+                    { "@type": "Question", "name": "¿Necesito crear una cuenta?", "acceptedAnswer": { "@type": "Answer", "text": "No. Podés empezar a rezar sin cuenta. Si más adelante creás una, tus reflexiones quedan guardadas para que no las pierdas." } },
+                    { "@type": "Question", "name": "¿De dónde salen las lecturas?", "acceptedAnswer": { "@type": "Answer", "text": "Siguen el calendario litúrgico de la Iglesia Católica. Los textos bíblicos son de “El Libro del Pueblo de Dios”, la traducción de la Conferencia Episcopal Argentina que se usa en la liturgia." } },
+                    { "@type": "Question", "name": "¿Funciona sin internet?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La app puede descargar las lecturas de los próximos 7 días para que reces aunque no tengas conexión. Lo encontrás en Ajustes." } },
+                    { "@type": "Question", "name": "¿Quién puede leer lo que escribo?", "acceptedAnswer": { "@type": "Answer", "text": "Solo vos. Tus reflexiones son privadas y no las compartimos con nadie. Más detalles en la política de privacidad." } },
+                    { "@type": "Question", "name": "¿Cuándo aparece lo del Papa?", "acceptedAnswer": { "@type": "Answer", "text": "Los domingos, con el Ángelus, y los miércoles, con la audiencia general. Aparece como una pestaña más junto a las lecturas del día." } }
+                ]
+            }
         ]
     }
     </script>

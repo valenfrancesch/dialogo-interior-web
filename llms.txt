@@ -1,0 +1,27 @@
+# Diálogo Interior
+
+> Diálogo Interior es una app católica gratuita, sin anuncios y sin suscripciones, para rezar el Evangelio de cada día con lectio divina. Está en español, para iOS y Android, y la creó Valentina (Valen) Francesch en Argentina.
+
+## Qué hace la app
+
+- Lecturas del día (primera lectura, salmo, Evangelio y comentario) según el calendario litúrgico de la Iglesia Católica.
+- Textos bíblicos de "El Libro del Pueblo de Dios", la traducción de la Conferencia Episcopal Argentina que se usa en la liturgia.
+- Lectio divina paso a paso: preparar el corazón, leer la Palabra, subrayar la "Luz del día", escribir la reflexión y elegir un "Propósito del día".
+- Diario espiritual privado y biblioteca de Luces y reflexiones por evangelista, con calendario.
+- Santo del día, Ángelus del Papa (domingos) y audiencia general (miércoles).
+- Biblioteca de oraciones: Eucaristía, devociones y día a día, y oraciones propias.
+- Widgets, recordatorio a la hora elegida, racha de oración, modo oración sin distracciones, modo oscuro y tamaño de letra ajustable.
+- Funciona sin conexión: descarga las lecturas de los próximos 7 días.
+- No hace falta crear una cuenta para empezar.
+
+## Enlaces
+
+- [Sitio web](https://dialogointerior.app/)
+- [App Store](https://apps.apple.com/app/id6762490880)
+- [Google Play](https://play.google.com/store/apps/details?id=com.dialogointerior.app)
+- [Instagram @dialogo.interior.app](https://www.instagram.com/dialogo.interior.app/)
+- [Política de privacidad](https://dialogointerior.app/privacidad.html)
+
+## Contacto
+
+dialogo.interior.app@gmail.com

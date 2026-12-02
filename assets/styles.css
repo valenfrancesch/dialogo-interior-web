@@ -716,6 +716,7 @@ h3 { font-size: 1.3rem; color: var(--acento); }
 .doc ul { padding-left: 1.2em; list-style: disc; }
 .doc li::marker { color: var(--detalle); }
 .doc a { color: var(--acento); }
+.doc a.btn { color: #fff; }
 
 /* ---------- Movimiento reducido ---------- */
 
